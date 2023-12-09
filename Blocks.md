@@ -5,4 +5,4 @@ The Jump Block allows players to jump higher than usual off of them, making park
 ## Marigold
 A new flower that can be commonly found in Desert and Savanna biomes, or in Desert Village Chests. The Marigold can be planted in a Flower Pot.
 ## Cloud Torch
-A new variant of the Torch that makes players fly up very high in the air! This can be used to make cool elevators, or can even just be used as a decoration. You can sneak to avoid being launched into the air.
+A new variant of the Torch that makes players fly up very high in the air! This can be used to make cool elevators, or can even just be used as a decoration. You can sneak to avoid being launched into the air. You can also use Cloud Bottles to convert a regular Torch into a Cloud Torch, either by right-clicking it, or by using a Crafting Table.
