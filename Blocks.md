@@ -3,7 +3,7 @@ The Sculky Amethyst Block is a compact block version of the Sculky Amethyst Shar
 ## Jump Block
 The Jump Block allows players to jump higher than usual off of them, making parkour more fun and unique. The arrow on the side of this block can make some cool directional indicators or just make a cool decoration in general.
 ## Marigold
-A new flower that can be commonly found in Desert and Savanna biomes, or in Desert Village Chests. The Marigold can be planted in a Flower Pot.
+A new flower that can be commonly found in Desert and Savanna biomes, or in Desert Village Chests. The Marigold can be planted in a Flower Pot and can be crafted into Yellow Dye.
 ## Cloud Torch
 A new variant of the Torch that makes players fly up very high in the air! This can be used to make cool elevators, or can even just be used as a decoration. You can sneak to avoid being launched into the air. You can also use Cloud Bottles to convert a regular Torch into a Cloud Torch, either by interaction with it or by using a Crafting Table.
 ## Suspicious Dirt
@@ -11,4 +11,10 @@ A new type of Suspicious block that acts like Suspicious Sand and Suspicious Gra
 ## Morning Glory
 A new type of vine block with blue flowers covering it. Sniffers can occasionally dig these out of the ground.
 ## Toggle Lamp
-Crafted from one Redstone Lamp and one Lever, these lamps can be toggled on and off by interacting with them. They also aren't powered by external sources of Redstone, so instead, they power external sources of Redstone.
+Crafted from one Redstone Lamp and one Lever, these lamps can be toggled on and off by interacting with them. They also aren't powered by external sources of Redstone, so instead, they power external sources of Redstone themselves.
+## Red Bromeliaceae
+A new flower that can be found in Jungles. One of three Bromeliaceae variants. The Red Bromeliaceae can be planted in a Flower Pot and can be crafted into Red Dye.
+## Pink Bromeliaceae
+Another new flower that can be found in Jungles. One of three Bromeliaceae variants. The Pink Bromeliaceae can be planted in a Flower Pot and can be crafted into Pink Dye.
+## Tropical Bromeliaceae
+Yet another new flower that can be found in Jungles. One of three Bromeliaceae variants, the Tropical Bromeliaceae can be planted in a Flower Pot and can be crafted into Orange Dye.
