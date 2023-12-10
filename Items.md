@@ -37,4 +37,4 @@ Not to be mistaken with the Boulder mob, this is a new projectile utilized by th
 ## Copper Bucket
 An early-game Bucket made from Copper, it cannot stack at all, has durability, and can only hold Water. Lava causes it to burn, and Powder Snow makes it instantly break. It only uses durability when you empty it.
 ## Breeze Rod *\*Experimental\**
-Breeze Rods are currently experimental, and currently have no functionality. Breeze Rods are dropped from a Breeze upon death.
+Breeze Rods are currently experimental, and can be enabled with the 1.21 experiments enabled. They currently have no functionality, and they are dropped from a Breeze upon death.
