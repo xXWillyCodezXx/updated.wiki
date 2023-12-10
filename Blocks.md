@@ -22,3 +22,5 @@ Yet another new flower that can be found in Jungles. One of three Bromeliaceae v
 The Bush is a new plant that can be found commonly in almost every type of Forest. They can also be trimmed with Shears, and you can get one Stick from trimming it.
 ## Trimmed Bush
 The trimmed variant of the Bush, that eventually grows its branches back, therefore becoming a regular Bush again.
+## Soul Candle
+A new variant of Candles that is crafted from Soul Sand/Soul Soil, and one String. It currently emits regular flames, but I soon hope to make it emit Soul Flames.
