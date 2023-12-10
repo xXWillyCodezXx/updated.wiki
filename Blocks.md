@@ -18,3 +18,7 @@ A new flower that can be found in Jungles. One of three Bromeliaceae variants. T
 Another new flower that can be found in Jungles. One of three Bromeliaceae variants. The Pink Bromeliaceae can be planted in a Flower Pot and can be crafted into 3 Pink Dye.
 ## Tropical Bromeliaceae
 Yet another new flower that can be found in Jungles. One of three Bromeliaceae variants, the Tropical Bromeliaceae can be planted in a Flower Pot and can be crafted into 3 Orange Dye.
+## Bush
+The Bush is a new plant that can be found commonly in almost every type of Forest. They can also be trimmed with Shears, and you can get one Stick from trimming it.
+## Trimmed Bush
+The trimmed variant of the Bush, that eventually grows its branches back, therefore becoming a regular Bush again.
