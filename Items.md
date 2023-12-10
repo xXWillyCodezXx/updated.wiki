@@ -1,1 +1,12 @@
-W.I.P
+## Sculky Amethyst Shard
+Made of an Amethyst Shard, and Sculk Veins, this is an item that can be smelted into Echo Shards in a Furnace.
+## Golden Potato
+Crafted from Gold Ingots, and a Potato, this item can be eaten to replenish all hunger, and heals most, if not, all of your health.
+## Music Disc - Tall
+"Tall" is a new Music Disc by Naps the Block Music, and can be crafted from 9 of its Music Disc Fragments.
+## Music Disc Fragment - Tall
+The Disc Fragments for the "Tall" Music Disc, which can be obtained from a Creeper exploding an Enderman. It is currently planned that this will be found differently in a future update.
+## Music Disc - Beginning
+"Beginning" is a new Music Disc by Laudividni, and is exclusively found in Desert Village chests.
+## Ancient Brush
+Can be found in Archeology, either in a Desert Well or in Trail Ruins. It's run-down and old, and can be repaired into a normal Brush, using a Crafting Table.
