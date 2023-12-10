@@ -1,0 +1,15 @@
+Some of the new Splashes added in this mod include:
+- Updating the game, it's in the name!
+- Easily detect ores!
+- Patina, patino, tomato, tomoto!
+- Remove Saddles!
+- Tastes like Oranges!
+- More Emeralds!
+- Jump higher, or be launched in the air!
+- Bush's Baked Beans!
+- More Reinforced stuff!
+- Updated: by SoulSandMan!
+- Bromeliaceae?!
+- You sure are a Glory in the Morning!
+- "It's not a rock, it's a Boulder!"
+- Barns and Stables!
