@@ -9,4 +9,8 @@ The Disc Fragments for the "Tall" Music Disc, which can be obtained from a Creep
 ## Music Disc - Beginning
 "Beginning" is a new Music Disc by Laudividni, and is exclusively found in Desert Village chests.
 ## Ancient Brush
-Can be found in Archeology, either in a Desert Well or in Trail Ruins. It's run-down and old, and can be repaired into a normal Brush, using a Crafting Table.
+Can be found in Archeology, either in a Desert Well or in Trail Ruins. It's run-down and old and can be repaired into a normal Brush using a Crafting Table.
+## Ore Detector
+A tool used for finding ores underneath of the block interacted with. However, it can only be used in the Overworld, and can only detect Overworld ores. It can, however, be upgraded to find ores in the Nether and to find Nether ores in a Smithing Table.
+## Identifier
+Another new tool that can be used for identifying Blocks and Entities. Saying "This is called: [Block/Entity Name]" on the player's screen.
