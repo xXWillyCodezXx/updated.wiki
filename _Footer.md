@@ -1,1 +1,1 @@
-Look at the other Updated mod Wiki pages for more information!
+Look at the other Updated mod Wiki pages for more information regarding the mod!
