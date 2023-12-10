@@ -1,1 +1,2 @@
-W.I.P
+## Abandoned Barn
+A cool-looking structure that a farmer abandoned many years ago. Horses still remain, but they're Zombie Horses and Skeleton Horses now! This means that Zombie Horses are finally used in Minecraft! Abandoned Barns also contain some early-game loot.
