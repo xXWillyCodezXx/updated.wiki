@@ -23,4 +23,12 @@ The Bush is a new plant that can be found commonly in almost every type of Fores
 ## Trimmed Bush
 The trimmed variant of the Bush, that eventually grows its branches back, therefore becoming a regular Bush again.
 ## Soul Candle
-A new variant of Candles that is crafted from Soul Sand/Soul Soil, and one String. It currently emits regular flames, but I soon hope to make it emit Soul Flames.
+A new variant of Candles that is crafted from Soul Sand/Soul Soil, and one String. It currently emits regular flames, but I soon hope to make it emit Soul Flames. This Candle variant can also be placed on a Cake to make a Soul Candle Cake.
+## Reinforced Iron Block
+A variant of the Iron Block that is visually a vertical version of an Iron Block with screws in it.
+## Iron Pillar
+The Iron Pillar is another variant of the Iron Block. It's a pillar made of Iron with a slightly modern design.
+## Iron Plaque
+An Iron variant of the Sign. It can be placed on the ground, or on walls.
+## Crossed Rail
+A new type of Rail, designed to allow Minecarts to approach from any given direction, and pass over it smoothly.
