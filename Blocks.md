@@ -9,7 +9,7 @@ A new variant of the Torch that makes players fly up very high in the air! This 
 ## Suspicious Dirt
 A new type of Suspicious block that acts like Suspicious Sand and Suspicious Gravel, and it doesn't currently generate in any structure.
 ## Morning Glory
-A new type of vine block with blue flowers covering it. Sniffers can occasionally dig these out of the ground.
+A new type of vine block with blue flowers covering it. Can be grown from Morning Buds.
 ## Toggle Lamp
 Crafted from one Redstone Lamp and one Lever, these lamps can be toggled on and off by interacting with them. They also aren't powered by external sources of Redstone, so instead, they power external sources of Redstone themselves.
 ## Red Bromeliaceae
