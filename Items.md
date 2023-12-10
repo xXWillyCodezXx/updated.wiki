@@ -17,6 +17,22 @@ Another new tool that can be used for identifying Blocks and Entities. Saying "T
 ## Cloud Bottle
 Can be obtained by using a Glass Bottle at the cloud height, and can be used to make Cloud Torches or Bamboo Blowpipes.
 ## Bamboo Blowpipe
-A brand new instrument, used for making some catchy tunes... maybe. You can also sneak in order to make some very fast-paced music.
+A brand new instrument, used for making some catchy tunes... maybe. You can also sneak to make some very fast-paced music.
 ## Morning Bud
-Can be found by Sniffers, and can be planted on Farmland to grow a Morning Glory.
+Sniffers can occasionally dig these out of the ground and these can be planted on Farmland to grow a Morning Glory.
+## Emerald Tools
+Emeralds can now be crafted into tools! These tools are stronger than Iron, but weaker than Diamond, and cannot be enchanted with anything other than Mending and Unbreaking.
+## Emerald Armor
+Emeralds can now be crafted into armor! This armor is stronger than Iron, but weaker than Diamond, and cannot be enchanted with anything other than Mending and Unbreaking. This armor also can be trimmed.
+## Netherite Horse Armor
+Netherite Horse Armor is an upgrade for Diamond Horse Armor. Horses deserve Netherite Armor too.
+## Dynamite
+A new projectile crafted into 9 from 1 TNT block, this is a variant of the TNT block that can be thrown. Dynamite also has some special interactions with certain blocks, such as Water, Lava, and Flames of any kind. Water stops Dynamite from emitting Smoke particles, and makes it drop upon colliding with the ground, rather than exploding. Lava and Fire/Lit Campfires make Dynamite create a stronger, fiery explosion. It can also be launched from Dispensers and can be crafted back into 1 TNT block from 9 Dynamite items.
+## Patina
+A new item that drops whenever you scrape Copper Blocks with an Axe to remove the Oxidation levels. Patina can be used to manually oxidize Copper Blocks.
+## Orange
+A new fruit that only drops from Jungle Leaves, it can be eaten to restore 5 hunger and to provide some Saturation.
+## Dripstone Boulder
+Not to be mistaken with the Boulder mob, this is a new projectile utilized by the Boulder mob that can break Pointed Dripstone and can knock entities WAY back. The Boulder mob can also drop this item upon death.
+## Copper Bucket
+An early-game Bucket made from Copper, it cannot stack at all, has durability, and can only hold Water. Lava causes it to burn, and Powder Snow makes it instantly break. It only uses durability when you empty it.
