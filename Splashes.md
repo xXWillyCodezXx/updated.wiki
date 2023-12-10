@@ -11,5 +11,5 @@ Some of the new Splashes added in this mod include:
 - Updated: by SoulSandMan!
 - Bromeliaceae?!
 - You sure are a Glory in the Morning!
-- "It's not a rock, it's a Boulder!"
+- It's not a Boulder, it's a rock!
 - Barns and Stables!
