@@ -1,7 +1,7 @@
 Some of the new Splashes added in this mod include:
 - Updating the game, it's in the name!
 - Easily detect ores!
-- Patina, patino, tomato, tomoto!
+- Patina, patono, tomato, tomoto!
 - Remove Saddles!
 - Tastes like Oranges!
 - More Emeralds!
