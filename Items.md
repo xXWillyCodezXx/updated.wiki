@@ -36,5 +36,5 @@ A new fruit that only drops from Jungle Leaves, it can be eaten to restore 5 hun
 Not to be mistaken with the Boulder mob, this is a new projectile utilized by the Boulder mob that can break Pointed Dripstone and can knock entities WAY back. The Boulder mob can also drop this item upon death.
 ## Copper Bucket
 An early-game Bucket made from Copper, it cannot stack at all, has durability, and can only hold Water. Lava causes it to burn, and Powder Snow makes it instantly break. It only uses durability when you empty it.
-## Breeze Rod *Experimental*
+## Breeze Rod \**Experimental*\*
 Breeze Rods are currently experimental, and currently have no functionality. Breeze Rods are dropped from a Breeze upon death.
