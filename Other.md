@@ -7,4 +7,4 @@ Saddles can now be removed from Pigs and Striders by simply sneaking and interac
 ## Better Boats
 You can now use custom names for Boats when placed.
 ## Brush Tweaks
-You can now use a Brush on Turtles to obtain Turtle Scutes, but this will result in your Brush instantly breaking.
+You can now use a Brush on Turtles to obtain Turtle Scutes. However, this results in your Brush instantly breaking.
