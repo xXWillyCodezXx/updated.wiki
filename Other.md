@@ -5,4 +5,4 @@ The Illusioner now has a Spawn Egg but still isn't found naturally throughout th
 ## Saddle Tweaks
 Saddles can now be removed from Pigs and Striders by simply sneaking and interacting with them. If a mob is seated on a Saddle when you try to take it off, the mob will make a sound to signify that it is currently a passenger, and is using that Saddle.
 ## Lead Tweaks
-Leads can now be attached to Boats, and can now be tied to Walls.
+Leads can now be attached to Boats.
